@@ -6,6 +6,16 @@
     <description>Pixelfetch Studio updates</description>
     <language>en</language>
     <item>
+      <title>Version 3.9.0 beta (build 1569)</title>
+      <pubDate>Fri, 11 Dec 2026 23:58:55 +0000</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>1569</sparkle:version>
+      <sparkle:shortVersionString>3.9.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[3.9.0 beta 2. New: Move Folder. File menu, Move Folder, or right-click a folder in the sidebar, moves it on the same drive, and its picks, shoot, edits and collections come with it. Stepping through photos in Edit is about twice as fast. Fixed: on exFAT and FAT32 drives and memory cards, Rename, Sort into Folders and Move to no longer hide the edits and clip transcripts of the files they move. An export that could not use a photo's edit now says so and names the photos. A Develop save that fails is kept and asked about at quit, and never recreates a folder you renamed in Finder. Un-picking a frame hands it back to the AI's own choice. Picks made before 3.0 are never cleared when a second old shoot is opened while the first is still being written out. Export never replaces a file that appeared while it was writing. Retry failed captions names the model that failed and says the price first. Stop in Model Bake-off ends the whole caption comparison. Lightroom Undo import never runs beside an import. The Mac stays awake while work runs. Plus smaller fixes from a whole-app review.]]></description>
+      <enclosure url="https://github.com/alexkess/pixelfetch-studio-releases/releases/download/v3.9.0-b1569/PixelfetchStudio-3.9.0-b1569.zip" sparkle:edSignature="YygZjuwOIN+6yZPB52Ikb68m69bVbky1YbwpgEPZLigVYXP/ISI8A+pD9AV0fnyLXqQm6FUcfZIScT3r8eiuBg==" length="24106093" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 3.9.0 beta (build 1543)</title>
       <pubDate>Fri, 27 Nov 2026 22:27:34 +0000</pubDate>
       <sparkle:channel>beta</sparkle:channel>
